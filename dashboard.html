@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Dashboard</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+        <link href="dashboard.css" rel="stylesheet">
+    </head>
+    <body>
+        <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+        
+        <div class="container-fluid">
+            <div class="row navbar">
+                <div class="col-9">
+                    <button class="btn">Borrowed Books</button>
+                </div>
+                <div class="col">
+                    <input type="text" class="form-control" placeholder="The elder scrolls">  
+                </div>
+                <button class="btn w-auto" type="submit">Search</button>
+            </div>                
+            <div class="row carousel slide my-5" data-bs-autoplay="true">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <image id="image-book-current" class="img-thumbnail float-start me-4"></image>
+                        <h1 id="book-title-current">Title</h1><br>
+                        <p id="synopsis-current">Synopsis</p>
+                    </div>
+
+                    <div class="carousel-item">
+                        <image id="book-1" class="img-thumbnail float-start me-4"></image>
+                        <h1 id="book-title-1">Title</h1><br>
+                        <p id="synopsis-1">Synopsis</p>
+                    </div>
+                    <div class="carousel-item">
+                        <image id="book-2" class="img-thumbnail float-start me-4"></image>
+                        <h1 id="book-title-2">Title</h1><br>
+                        <p id="synopsis-2">Synopsis</p>
+                    </div>
+                    
+                    <div class="carousel-item">
+                        <image id="book-3" class="img-thumbnail float-start me-4"></image>
+                        <h1 id="book-title-3">Title</h1><br>
+                        <p id="synopsis-3">Synopsis</p>
+                    </div>
+
+                </div>
+                
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    </div>
+                </div>
+            </div>
+
+            TBC 
+            <div class="row my-10">
+                <h1>All books</h1>
+                <div class="cards">
+                    
+                </div>
+            </div>
+            
+        </div>
+        
+        
+    </body>
+</html>
+
